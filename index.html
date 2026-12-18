@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Anime Academy Online</title><link rel="stylesheet" href="style.css"></head>
+<body><canvas id="world"></canvas>
+<header><b>✦ ANIME ACADEMY ONLINE</b><span id="status">Conectando…</span><span id="playerCount">Jugadores: 0</span></header>
+<section id="profile"><label>Nombre de estudiante <input id="name" maxlength="18" value="Estudiante"></label><button id="join">Entrar</button><div>❤️ <span id="hp">100</span>　⚡ <span id="energy">100</span>　🪙 <span id="coins">0</span></div></section>
+<section id="phone" class="hidden"><button class="close" id="closePhone">Cerrar ✕</button><h3>📱 Teléfono</h3><div class="apps"><button>📸 Instagram</button><button>💬 Mensajes</button><button>👥 Contactos</button><button>⭐ Fans Online</button></div><p>Aplicaciones de demostración del prototipo.</p></section>
+<section id="chat"><div id="messages"><p class="muted">Chat global de la academia</p></div><form id="chatForm"><input id="chatInput" maxlength="140" placeholder="Escribe un mensaje…"><button>Enviar</button></form></section>
+<nav><div id="stick"><div id="knob"></div></div><div class="actions"><button id="phoneBtn">📱<small>Teléfono</small></button><button id="skill">✦<small>Habilidad</small></button><button id="attack">⚔<small>Atacar</small></button></div></nav>
+<footer>WASD / Flechas: moverse · Espacio: atacar · E: habilidad · Enter: chat</footer>
+<script src="client.js"></script></body></html>
